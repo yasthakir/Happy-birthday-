@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Love ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,700&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0e1433;--moon:#f6d58e;--peach:#f7b98a;--rose:#e98bb0;--wood:#7a4b2a;--wood2:#a8703f;--ink:#fff6e8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--night);color:var(--ink);font:500 16px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden;max-width:520px;margin:0 auto}
+#bg{position:fixed;inset:0;z-index:0}#bg video{width:100%;height:100%;object-fit:cover;max-width:520px;margin:0 auto;display:block}
+#bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,51,.35),transparent 18%,transparent 62%,rgba(14,20,51,.7))}
+#bar{position:fixed;top:0;left:0;height:3px;z-index:6;width:100%;transform-origin:0;transform:scaleX(0);background:linear-gradient(90deg,var(--moon),var(--rose))}
+.dots{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:12px}.dots a{width:8px;height:8px;border-radius:50%;background:rgba(255,246,232,.35);transition:.4s}.dots a.act{height:26px;border-radius:6px;background:var(--moon);box-shadow:0 0 12px var(--moon)}
+.w{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(.4em);transition:.9s cubic-bezier(.2,.8,.2,1)}.on .w{opacity:1;filter:none;transform:none}
+.ff{position:fixed;inset:0;pointer-events:none;z-index:1}.ff i{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--moon);box-shadow:0 0 10px 3px rgba(246,213,142,.7);animation:fl 7s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translate(0,0);opacity:.2}50%{transform:translate(20px,-40px);opacity:1}}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;max-width:520px;margin:0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+.logo{font:italic 700 22px Fraunces,Georgia,serif;color:var(--moon);text-shadow:0 0 14px rgba(246,213,142,.6)}
+.mus{width:44px;height:44px;border-radius:50%;border:1px solid rgba(246,213,142,.5);background:rgba(14,20,51,.6);color:var(--moon);font-size:18px}
+main{position:relative;z-index:2}
+section{min-height:130svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 30px 60px 18px}
+#hero{min-height:100svh;justify-content:center;text-align:center;padding-top:60px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:700;line-height:1.15}
+h1{font-size:clamp(34px,10vw,46px);text-shadow:0 2px 20px rgba(0,0,0,.6)}
+h2{font-size:clamp(30px,8.5vw,40px);color:var(--moon)}
+.car{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;perspective:1000px;margin:26px -30px 0 -18px;padding:20px 18%;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.car .pol{flex:0 0 64%;scroll-snap-align:center;margin:0 -4%;transition:opacity .8s;padding:10px 10px 34px;border-radius:6px;box-shadow:0 24px 50px rgba(0,0,0,.6),0 0 30px rgba(246,213,142,.25)}
+.car .pol img{border-radius:3px}
+@keyframes sh{to{background-position:200% center}}
+h1 .w,h2 .w{animation:sh 6s linear infinite;background-size:200% auto!important;}
+h1 .w,h2 .w{background:linear-gradient(100deg,#fff4c2,var(--moon) 25%,#ff8fc0 50%,var(--peach) 75%,#fff4c2);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+h1,h2{filter:drop-shadow(0 2px 2px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(246,213,142,.45));letter-spacing:-.01em}
+h1{font-size:clamp(38px,11vw,52px)}
+.sub{margin:14px 0 30px;color:#ffd6e6;font-size:20px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.8),0 0 14px rgba(233,139,176,.7)}
+.sign{position:relative;background:linear-gradient(150deg,rgba(40,30,90,.62),rgba(14,20,51,.72));backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1.5px solid rgba(246,213,142,.55);border-radius:24px;padding:22px 22px 20px;box-shadow:0 20px 50px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25);transform:translateY(50px) scale(.96);opacity:0;transition:1.1s cubic-bezier(.2,.8,.2,1)}
+.sign:before{content:"";position:absolute;left:22px;right:22px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--moon),transparent)}
+.sign p{margin-top:10px;color:#fff;font-weight:700;font-size:17px;text-shadow:0 1px 3px rgba(0,0,0,.6)}.on .sign,.on.sign{opacity:1;transform:none}
+.btn{display:inline-block;min-height:48px;padding:12px 26px;border:0;border-radius:30px;background:linear-gradient(90deg,var(--peach),var(--rose));color:#2a1430;font:700 16px Nunito,sans-serif;box-shadow:0 0 24px rgba(233,139,176,.6)}
+.down{animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(8px)}}
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:22px 16px;margin-top:22px}
+.pol{background:#fff8ee;padding:8px 8px 26px;border-radius:3px;box-shadow:0 10px 24px rgba(0,0,0,.5);transform:rotate(var(--r));border:0;opacity:0;transition:.8s}.on .pol{opacity:1}
+.pol img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.dreams{display:grid;gap:10px;margin-top:14px}.dreams div{font-weight:700;color:#fff;background:rgba(233,139,176,.18);border:1px solid rgba(255,143,192,.55);border-radius:12px;padding:10px 14px}
+#final{text-align:center;justify-content:center}
+.heart{width:120px;height:120px;margin:0 auto 26px;background:var(--rose);transform:rotate(45deg);box-shadow:0 0 60px 20px rgba(233,139,176,.6);animation:beat 1.2s infinite}
+.heart:before,.heart:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--rose)}.heart:before{left:-60px}.heart:after{top:-60px}
+@keyframes beat{50%{transform:rotate(45deg) scale(1.12)}}
+ .ov{position:fixed;inset:0;z-index:10;background:rgba(8,10,28,.92);display:none;align-items:center;justify-content:center;padding:24px}.ov.show{display:flex}
+.ov img{max-width:100%;max-height:80svh;border:8px solid #fff8ee;border-radius:4px}
+.letter{background:#fff3df;color:#4a2a1a;border-radius:10px;padding:26px 22px;max-width:420px;max-height:80svh;overflow:auto;font-family:Fraunces,Georgia,serif;font-style:italic;line-height:1.75;animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+.letter h2{color:#b0466e;margin-bottom:10px}@keyframes pop{from{transform:scale(.6);opacity:0}}
+.x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff3;color:#fff;font-size:20px}
+.cf{position:fixed;top:-30px;z-index:11;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110svh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="bg"><video id="v" muted playsinline preload="auto"></video></div>
+<div class="ff" id="ff"></div>
+<header><span class="logo">Our Love ♡</span><button class="mus" id="mus" aria-label="Play music">♪</button></header>
+<main>
+<section id="hero" data-t="0"><h1>Every love story has a beginning…</h1><p class="sub">Ours became my favourite journey ♡</p><a href="#story" class="btn down">Scroll down ↓</a></section>
+<section id="story" data-t="5"><div class="sign"><h2>Our story</h2><p>The first smile, the first walk, the first time your hand found mine. Every moment with you becomes a memory worth keeping.</p></div></section>
+<section id="journey" data-t="12"><div class="sign"><h2>Our journey</h2><p>Wherever life takes you, I wish to be your favourite passenger.</p></div></section>
+<section id="memories" data-t="18"><div class="sign"><h2>Our memories</h2><p>Tap a photo to open it.</p></div><div class="wall car" id="wall"></div></section>
+<section id="family" data-t="23"><div class="sign"><h2>Our little family</h2><p>You, me and our little miracle… My favourite universe.</p></div><div class="wall car" id="wall2"></div></section>
+<section id="dreams" data-t="25.5"><div class="sign"><h2>Our dreams</h2><p>My favourite future is the one with you.</p><div class="dreams"><div>🏍️ More midnight rides, just us two</div><div>🏡 A home full of her laughter</div><div>👵👴 Growing old, still holding hands</div></div></div></section>
+<section id="bday" data-t="28.5"><div class="sign" style="text-align:center"><h2>Happy Birthday, My Love ♡</h2><p>If I could choose again, I would still choose you.</p><p style="margin-top:16px"><button class="btn" id="open">Open your surprise</button></p></div></section>
+<section id="final" data-t="30"><div class="heart"></div><h1>I Love You Always ♡</h1><p class="sub">Forever yours</p></section>
+</main>
+<div id="bar"></div><div class="dots" id="dots"></div>
+<div class="ov" id="lb"><button class="x" aria-label="Close">✕</button><img id="lbi" alt="Memory"></div>
+<div class="ov" id="lt"><button class="x" aria-label="Close">✕</button><div class="letter"><h2>To my love,</h2><p>Happy birthday to the man who made my ordinary days magical. Thank you for every ride, every laugh, every time you held my hand when the road was dark.</p><p style="margin-top:10px">You are my safest place, the best papa our little girl could ask for, and the answer to every wish I ever made on the moon.</p><p style="margin-top:10px">Today and always — I choose you. ♡</p><p style="margin-top:14px;text-align:right">— Yours forever</p></div></div>
+<audio id="au" loop src="music.m4a"></audio>
+<script>
+const P=["memory-01.jpg", "memory-02.jpg", "memory-03.jpg", "memory-04.jpg", "memory-05.jpg", "memory-06.jpg", "memory-07.jpg", "memory-08.jpg", "memory-09.jpg"],P2=["family-01.jpg", "family-02.jpg", "family-03.jpg", "family-04.jpg", "family-05.jpg", "family-06.jpg", "family-07.jpg", "family-08.jpg"],v=document.getElementById('v');
+v.src='video.mp4';
+const S=[...document.querySelectorAll('section')];let tgt=0,cur=0;
+function calc(){const y=scrollY+innerHeight*.4;for(let i=S.length-1;i>=0;i--){if(y>=S[i].offsetTop){const a=+S[i].dataset.t,n=S[i+1],b=n?+n.dataset.t:a,f=n?Math.min(1,(y-S[i].offsetTop)/(n.offsetTop-S[i].offsetTop)):0;tgt=a+(b-a)*f;return}}tgt=0}
+(function tick(){cur+=(tgt-cur)*.12;if(v.readyState>1&&Math.abs(v.currentTime-cur)>.03)v.currentTime=Math.min(cur,v.duration-.05||0);requestAnimationFrame(tick)})();
+addEventListener('scroll',calc,{passive:true});addEventListener('resize',calc);calc();
+document.addEventListener('touchstart',()=>v.play().then(()=>v.pause()).catch(()=>{}),{once:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.25});S.forEach(s=>io.observe(s));
+const ff=document.getElementById('ff');for(let i=0;i<18;i++){const d=document.createElement('i');d.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${-Math.random()*7}s`;ff.appendChild(d)}
+const wall=document.getElementById('wall'),lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+function flow(el){const c=el.scrollLeft+el.clientWidth/2;[...el.children].forEach(b=>{const d=(b.offsetLeft+b.offsetWidth/2-c)/el.clientWidth,a=Math.min(Math.abs(d),1);b.style.transform=`rotateY(${Math.max(-1,Math.min(1,d))*-45}deg) scale(${1-a*.28})`;b.style.zIndex=100-Math.round(a*50);b.style.filter=`brightness(${1-a*.55})`})}
+function mk(L,el){L.forEach((s,i)=>{const b=document.createElement('button');b.className='pol';b.innerHTML=`<img src="${s}" alt="Memory ${i+1}" loading="lazy">`;b.onclick=()=>{lbi.src=s;lb.classList.add('show')};el.appendChild(b)});el.addEventListener('scroll',()=>requestAnimationFrame(()=>flow(el)),{passive:true});setTimeout(()=>flow(el),300);addEventListener('resize',()=>flow(el))}
+mk(P,wall);mk(P2,document.getElementById('wall2'));
+document.querySelectorAll('.ov').forEach(o=>o.onclick=e=>{if(e.target===o||e.target.classList.contains('x'))o.classList.remove('show')});
+const au=document.getElementById('au'),mb=document.getElementById('mus');mb.onclick=()=>{if(au.paused){au.play();mb.textContent='❚❚'}else{au.pause();mb.textContent='♪'}};
+document.getElementById('open').onclick=()=>{document.getElementById('lt').classList.add('show');for(let i=0;i<40;i++){const c=document.createElement('span');c.className='cf';c.textContent=['♥','✦','🎉','♡'][i%4];c.style.cssText=`left:${Math.random()*100}%;font-size:${14+Math.random()*16}px;color:${['#e98bb0','#f6d58e','#f7b98a'][i%3]};animation-duration:${2.5+Math.random()*2}s;animation-delay:${Math.random()}s`;document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}};
+const dots=document.getElementById('dots'),bar=document.getElementById('bar');S.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.setAttribute('aria-label',s.id);dots.appendChild(a)});
+document.querySelectorAll('h1,h2').forEach(t=>{t.innerHTML=t.textContent.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*.08}s">${w}</span>`).join(' ')});
+function prog(){bar.style.transform=`scaleX(${scrollY/(document.body.scrollHeight-innerHeight)})`;const y=scrollY+innerHeight/2;S.forEach((s,i)=>dots.children[i].classList.toggle('act',y>=s.offsetTop&&y<s.offsetTop+s.offsetHeight))}addEventListener('scroll',prog,{passive:true});prog();
+</script></body></html>
